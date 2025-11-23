@@ -321,6 +321,7 @@ libexec/samba/samba-dcerpcd
 %%PKGCONFIGDIR%%/samba-policy.pc
 %%PKGCONFIGDIR%%/samdb.pc
 @comment Setup files
+%%DATADIR%%/samba/mdssvc/elasticsearch_mappings.json
 @comment Man pages
 %%MANPAGES%%share/man/man1/dbwrap_tool.1.gz
 %%MANPAGES%%share/man/man1/gentest.1.gz
